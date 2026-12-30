@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Sujeet Kumar - DevSecOps Engineer | Azure | Terraform | CI/CD | Docker | Cloud Security" width="100%" />
+<img src="./assets/banner.svg" alt="Sujeet Kumar - Sr. DevOps Consultant | Azure | Terraform | CI/CD | Docker | Cloud Security" width="100%" />
 
 <a href="https://readme-typing-svg.demolab.com/">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&width=920&height=60&lines=DevSecOps+Engineer+%7C+Azure+%7C+Terraform+%7C+CI%2FCD+%7C+Docker+%7C+Cloud+Security;17%2B+Years+of+IT+Experience+%7C+7%2B+Years+in+Azure%2C+Terraform+%26+DevSecOps;Shift-Left+Security%3A+SAST+%E2%80%A2+DAST+%E2%80%A2+SCA+%E2%80%A2+Secret+%26+Container+Scanning;Azure+CAF+Landing+Zones+%7C+Hub-and-Spoke+%7C+Policy-as-Code+(Checkov%2C+OPA%2C+TFLint)" alt="Sujeet Kumar Headline" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&width=920&height=60&lines=Sr.+DevOps+Consultant+%7C+Azure+%7C+Terraform+%7C+CI%2FCD+%7C+Docker+%7C+Cloud+Security;17%2B+Years+of+IT+Experience+%7C+7%2B+Years+in+Azure%2C+Terraform+%26+DevSecOps;Shift-Left+Security%3A+SAST+%E2%80%A2+DAST+%E2%80%A2+SCA+%E2%80%A2+Secret+%26+Container+Scanning;Azure+CAF+Landing+Zones+%7C+Hub-and-Spoke+%7C+Policy-as-Code+(Checkov%2C+OPA%2C+TFLint)" alt="Sujeet Kumar Headline" />
 </a>
 
-### 🛡️ DevSecOps Engineer | Azure · Terraform · CI/CD · Docker · Cloud Security
-📍 **Bengaluru, Karnataka, India** &nbsp;|&nbsp; 💼 **17+ Years IT Experience (7+ Years Azure & IaC)**
+### 🛡️ Sr. DevOps Consultant | Azure · Terraform · CI/CD · Docker · Cloud Security
+📍 **Noida, Uttar Pradesh, India** &nbsp;|&nbsp; 💼 **17+ Years IT Experience (7+ Years Azure & IaC)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sujeetkumarDevOps-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sujeetkumarDevOps)
 [![GitHub](https://img.shields.io/badge/GitHub-Sujeetkumar122-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sujeetkumar122?tab=repositories)
 [![Email](https://img.shields.io/badge/Email-shu8881@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shu8881@gmail.com)
-[![Status](https://img.shields.io/badge/Role-DevSecOps_Engineer_@_RIL-16803D?style=for-the-badge)](#-professional-experience)
+[![Status](https://img.shields.io/badge/Role-Sr._DevOps_Consultant_@_RIL-16803D?style=for-the-badge)](#-professional-experience)
 
 </div>
 
@@ -20,7 +20,7 @@
 
 ## 👋 About Me
 
-I am a **DevSecOps and Cloud Engineer** with **17+ years of overall IT experience**, including **7+ years specializing in Microsoft Azure, Terraform (Infrastructure as Code), and secure CI/CD pipelines**.
+I am a **Sr. DevOps Consultant** with **17+ years of overall IT experience**, including **7+ years specializing in Microsoft Azure, Terraform (Infrastructure as Code), and secure CI/CD pipelines**.
 
 I design, automate, and harden scalable cloud architectures aligned with the **Microsoft Cloud Adoption Framework (CAF)**, embedding **shift-left security checks** early in CI/CD pipelines (SAST, DAST, secret scanning, SCA/dependency scanning, container scanning, and Policy-as-Code) so vulnerabilities and misconfigurations are caught well before production release.
 
@@ -108,8 +108,8 @@ flowchart LR
 
 ## 💼 Professional Experience
 
-### **DevSecOps Engineer — Reliance Industries Ltd**
-*August 2023 – Present (3+ Years) | Bengaluru, Karnataka*
+### **Sr. DevOps Consultant — Reliance Industries Ltd**
+*August 2023 – Present (3+ Years) | Noida, Uttar Pradesh, India*
 * Designed secure, highly available Azure Landing Zone architectures aligned with **Microsoft CAF** using Terraform (Management Groups, RBAC, Azure Policy, Blueprints, tagging, shared services, identity).
 * Engineered Hub-and-Spoke topologies with **Azure Firewall**, NSGs, Private Endpoints, and VPN/ExpressRoute for secure workload onboarding.
 * Embedded **Shift-Left Security** (SAST, DAST, secret scanning, SCA, container image scanning, IaC & Policy-as-Code) across Azure DevOps and GitHub Actions using **Checkov, Trivy, Gitleaks, SonarQube, Defender for Cloud, and Azure Key Vault**.
