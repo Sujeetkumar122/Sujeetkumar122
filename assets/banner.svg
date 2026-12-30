@@ -192,7 +192,7 @@
   <!-- Main Hero Title & Identity -->
   <g transform="translate(50, 94)">
     <text x="0" y="0" class="hud-title">SUJEET KUMAR</text>
-    <text x="2" y="32" class="hud-sub">DEVSECOPS ENGINEER | AZURE &#8226; TERRAFORM &#8226; CI/CD</text>
+    <text x="2" y="32" class="hud-sub">Sr. DevOps Consultant | AZURE &#8226; TERRAFORM &#8226; CI/CD</text>
     <text x="2" y="58" class="hud-tag">AZURE &#8226; TERRAFORM &#8226; GITHUB ACTIONS &#8226; DOCKER &#8226; CLOUD SECURITY</text>
   </g>
 
